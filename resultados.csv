@@ -1,0 +1,36 @@
+﻿Longitud_A;Longitud_B;Algoritmo;Tiempo_CPU_s;Memoria_Python_KB;Memoria_RSS_KB;Longitud_LCS;Estado
+100;100;A - Recursiva directa;;;N/D;;NO EJECUTABLE EN TIEMPO RAZONABLE
+100;100;B - Hirschberg;0.015625;6.14;N/D;60;OK
+100;100;C - Programacion dinamica;0.000000;86.47;N/D;60;OK
+250;250;A - Recursiva directa;;;N/D;;NO EJECUTABLE EN TIEMPO RAZONABLE
+250;250;B - Hirschberg;0.093750;12.04;N/D;162;OK
+250;250;C - Programacion dinamica;0.015625;506.66;N/D;162;OK
+500;500;A - Recursiva directa;;;N/D;;NO EJECUTABLE EN TIEMPO RAZONABLE
+500;500;B - Hirschberg;0.531250;21.86;N/D;321;OK
+500;500;C - Programacion dinamica;0.609375;2141.23;N/D;321;OK
+1000;1000;A - Recursiva directa;;;N/D;;NO EJECUTABLE EN TIEMPO RAZONABLE
+1000;1000;B - Hirschberg;3.093750;56.30;N/D;643;OK
+1000;1000;C - Programacion dinamica;2.984375;11741.71;N/D;643;OK
+1500;1500;A - Recursiva directa;;;N/D;;NO EJECUTABLE EN TIEMPO RAZONABLE
+1500;1500;B - Hirschberg;8.921875;94.39;N/D;971;OK
+1500;1500;C - Programacion dinamica;6.562500;29280.19;N/D;971;OK
+
+Longitud;Algoritmo;Tiempo_CPU_s;Memoria_Python_KB;Longitud_LCS
+8;A - Recursiva;0.000000;0.79;5
+8;B - Hirschberg;0.000000;0.87;5
+8;C - Dinamica;0.000000;0.96;5
+10;A - Recursiva;0.000000;1.08;6
+10;B - Hirschberg;0.000000;1.11;6
+10;C - Dinamica;0.000000;1.27;6
+12;A - Recursiva;0.015625;1.33;6
+12;B - Hirschberg;0.000000;1.26;6
+12;C - Dinamica;0.000000;1.65;6
+14;A - Recursiva;0.062500;1.59;8
+14;B - Hirschberg;0.000000;1.43;8
+14;C - Dinamica;0.000000;2.10;8
+16;A - Recursiva;1.328125;2.00;8
+16;B - Hirschberg;0.000000;1.46;8
+16;C - Dinamica;0.000000;2.67;8
+18;A - Recursiva;35.000000;2.24;8
+18;B - Hirschberg;0.000000;2.05;8
+18;C - Dinamica;0.000000;3.23;8
