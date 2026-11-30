@@ -73,10 +73,3 @@ py benchmark.py | Out-File -Encoding utf8 resultados.csv
 - **Medidas:** tiempo de CPU con `time.process_time()` y memoria máxima con `tracemalloc`.
 
 La versión A es exponencial, así que con 100 o más símbolos se indica como "no ejecutable en tiempo razonable". Con 18 símbolos tarda entre 35 y 42 s en un equipo con Windows.
-
-## Notas
-
-- En Windows el reloj tiene una resolución de unos 15,6 ms, por lo que `0.000000` s significa "inferior a la resolución".
-- Los tiempos varían entre ejecuciones; la memoria medida con `tracemalloc` es determinista.
-- La columna de memoria RSS solo está disponible en Linux/macOS (aparece `N/D` en Windows).
-- El benchmark completo tarda unos 1-2 minutos, sobre todo por la versión recursiva con 18 símbolos.
